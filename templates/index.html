@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080f20">
+    <meta name="description" content="SpamGuard AI - Intelligent email spam detection powered by Machine Learning.">
+
+    <title>SpamGuard AI | Intelligent Email Protection</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="grid-overlay"></div>
+</div>
+
+<div class="page-shell">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="topbar">
+
+        <div class="brand">
+
+            <div class="brand-mark">✉</div>
+
+            <div class="brand-copy">
+
+                <span class="brand-name">SpamGuard AI</span>
+
+                <span class="status-pill">
+                    <span class="status-dot"></span>
+                    AI SYSTEM ONLINE
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="header-tag">
+            ✦ INTELLIGENT EMAIL PROTECTION
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-grid">
+
+        <!-- LEFT HERO SECTION -->
+
+        <section class="hero-col">
+
+            <p class="eyebrow">
+                EMAIL ANALYZER
+            </p>
+
+            <h1 class="hero-title">
+                Detect Spam.<br>
+                <span>Stay Protected.</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Experience smarter email security with Machine Learning.
+                Analyze suspicious messages and identify spam instantly.
+            </p>
+
+
+            <!-- TECHNOLOGY STACK -->
+
+            <div class="stack-panel">
+
+                <p class="stack-label">
+                    POWERED BY MACHINE LEARNING
+                </p>
+
+                <div class="stack-grid">
+
+                    <div class="stack-chip">
+                        <span class="chip-icon">🐍</span>
+                        <span>Python</span>
+                    </div>
+
+                    <div class="stack-chip">
+                        <span class="chip-icon">🧠</span>
+                        <span>Naive Bayes</span>
+                    </div>
+
+                    <div class="stack-chip">
+                        <span class="chip-icon">📊</span>
+                        <span>TF-IDF</span>
+                    </div>
+
+                    <div class="stack-chip">
+                        <span class="chip-icon">⚡</span>
+                        <span>Flask</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ANALYZER CARD ================= -->
+
+        <section class="analyzer-card" aria-label="Email Analyzer">
+
+            <div class="card-header">
+
+                <div>
+                    <h2>Analyze your message</h2>
+
+                    <p class="card-hint">
+                        Paste email content for instant spam detection
+                    </p>
+                </div>
+
+                <span class="ai-badge">
+                    ✦ AI Powered
+                </span>
+
+            </div>
+
+
+            <form id="analyzeForm" class="analyzer-form" novalidate>
+
+                <!-- EMAIL INPUT -->
+
+                <div class="field-meta">
+
+                    <label for="emailInput" class="field-label">
+                        <span>✉</span>
+                        Email Content
+                    </label>
+
+                    <span id="charCount" class="char-count">
+                        0 characters
+                    </span>
+
+                </div>
+
+
+                <textarea
+                    id="emailInput"
+                    name="email"
+                    rows="7"
+                    placeholder="Paste your email or message here..."
+                    spellcheck="true"
+                    required
+                ></textarea>
+
+
+                <!-- PRIVACY -->
+
+                <div class="privacy-row">
+
+                    <span class="privacy-note">
+                        🔒 Your message is analyzed by the local ML model.
+                    </span>
+
+                    <button
+                        type="button"
+                        id="clearBtn"
+                        class="btn-ghost">
+                        Clear text ↗
+                    </button>
+
+                </div>
+
+
+                <!-- ANALYZE BUTTON -->
+
+                <div class="actions-row">
+
+                    <button
+                        type="submit"
+                        id="analyzeBtn"
+                        class="btn-primary">
+
+                        <span class="btn-spinner" aria-hidden="true"></span>
+
+                        <span class="btn-label">
+                            ✦ Analyze Email →
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- ================= SAMPLE EMAILS ================= -->
+
+                <section class="samples-section">
+
+                    <div class="samples-header">
+
+                        <span class="samples-eyebrow">
+                            ✦ SMART EMAIL TESTING
+                        </span>
+
+                        <h3>Explore Sample Emails</h3>
+
+                        <p>
+                            Try these sample messages and see how
+                            our AI classifies suspicious and legitimate emails.
+                        </p>
+
+                    </div>
+
+
+                    <div class="samples-grid">
+
+
+                        <!-- SPAM EMAIL -->
+
+                        <div class="sample-card spam-example">
+
+                            <div class="sample-card-top">
+
+                                <div class="sample-icon spam-icon">
+                                    ✉
+                                </div>
+
+                                <span class="sample-tag spam-tag">
+                                    ⚠ SPAM EXAMPLE
+                                </span>
+
+                            </div>
+
+
+                            <div class="email-preview">
+
+                                <span class="email-label">
+                                    EMAIL PREVIEW
+                                </span>
+
+                                <h4>
+                                    Congratulations! You've Won a Prize!
+                                </h4>
+
+                                <div class="email-divider"></div>
+
+                                <p>
+                                    Congratulations! You have won a FREE
+                                    iPhone! Click here immediately to claim
+                                    your prize. Limited offer! Claim your
+                                    reward now!
+                                </p>
+
+                                <div class="email-warning">
+                                    ⚠ Suspicious promotional content
+                                </div>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                id="spamSampleBtn"
+                                class="sample-action spam-action">
+
+                                <span>Analyze Spam Email</span>
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- SAFE EMAIL -->
+
+                        <div class="sample-card safe-example">
+
+                            <div class="sample-card-top">
+
+                                <div class="sample-icon safe-icon">
+                                    ✉
+                                </div>
+
+                                <span class="sample-tag safe-tag">
+                                    ✓ SAFE EXAMPLE
+                                </span>
+
+                            </div>
+
+
+                            <div class="email-preview">
+
+                                <span class="email-label">
+                                    EMAIL PREVIEW
+                                </span>
+
+                                <h4>
+                                    Meeting Schedule – Tomorrow
+                                </h4>
+
+                                <div class="email-divider"></div>
+
+                                <p>
+                                    Hi John, our meeting is scheduled
+                                    for tomorrow at 10 AM. Please review
+                                    the project documents before attending.
+                                    Thank you.
+                                </p>
+
+                                <div class="email-safe">
+                                    ✓ Normal professional communication
+                                </div>
+
+                            </div>
+
+
+                            <button
+                                type="button"
+                                id="safeSampleBtn"
+                                class="sample-action safe-action">
+
+                                <span>Analyze Safe Email</span>
+                                <span>→</span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="samples-footer">
+
+                        <span>🔒</span>
+
+                        <span>
+                            Sample messages are classified by your
+                            trained Naive Bayes model.
+                        </span>
+
+                    </div>
+
+                </section>
+
+            </form>
+
+
+            <!-- ================= RESULT PANEL ================= -->
+
+            <div
+                id="resultBox"
+                class="result-box hidden"
+                role="status"
+                aria-live="polite">
+
+                <div class="result-top">
+
+                    <span
+                        id="resultBadge"
+                        class="result-badge">
+                        PENDING
+                    </span>
+
+                    <span
+                        id="resultConfidence"
+                        class="result-confidence">
+                        Confidence: --%
+                    </span>
+
+                </div>
+
+
+                <div class="meter-track">
+
+                    <div
+                        id="resultMeter"
+                        class="meter-fill">
+                    </div>
+
+                </div>
+
+
+                <p
+                    id="resultSummary"
+                    class="result-summary">
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 SpamGuard AI · Intelligent Email Classification System
+        </p>
+
+        <p>
+            Built with Machine Learning &amp; Python
+        </p>
+
+    </footer>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>
